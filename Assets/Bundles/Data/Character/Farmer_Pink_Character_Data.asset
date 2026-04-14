@@ -1,22 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e82dc72e3081ee14b8ade372515dd883, type: 3}
-  m_Name: Farmer_Pink_Character_Data
-  m_EditorClassIdentifier: 
-  characterName: Farmer_Pink
-  cost: 0
-  icon: {fileID: -150523396, guid: 0c187a32c5bde4747be8d00770b07403, type: 3}
-  prefab: {fileID: 7038210052524713370, guid: d283ad49ff76e1d4aba35a4a3e08f304, type: 3}
-  hasStartingAbility: 0
-  startingAbility: 0
-  baseHP: 100
-  baseDamage: 1
+version https://git-lfs.github.com/spec/v1
+oid sha256:0eebb8678dc748a549de7d149a9ec4552a88ab5bfd3d72f4fc05a62a483e33dc
+size 696

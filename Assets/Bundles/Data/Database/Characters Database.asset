@@ -1,19 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6347c4bf45db0cb4b9b95edb3aa5908e, type: 3}
-  m_Name: Characters Database
-  m_EditorClassIdentifier: 
-  characters:
-  - {fileID: 11400000, guid: c3bb9c19b7d04074282363d91160c196, type: 2}
-  - {fileID: 11400000, guid: e7540bb7571a20b40a001bb271f25d8a, type: 2}
-  - {fileID: 11400000, guid: 840df5b7f40cea84583b8724617f9d10, type: 2}
-  - {fileID: 11400000, guid: 8e5bf0c9a4dfb8645959f5cc1046f93e, type: 2}
+version https://git-lfs.github.com/spec/v1
+oid sha256:5e13845163ab2c0494d5ea39d861d9c66dc751335c7d3814d729143cf6eff19e
+size 710

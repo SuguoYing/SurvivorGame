@@ -1,18 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dd211efefaf78d844b072b63fb80c40b, type: 3}
-  m_Name: Bossfight Data Void
-  m_EditorClassIdentifier: 
-  bossType: 4
-  displayName: Void
-  bossPrefab: {fileID: 1090571174421192766, guid: 65fc20f9c4000714ab78a84619f6b8ef, type: 3}
-  fencePrefab: {fileID: 6967435664897069084, guid: 5558991dbcad058409cdcf21cd73dea0, type: 3}
+version https://git-lfs.github.com/spec/v1
+oid sha256:9dc54aa5fec143ca670b73163e9361dd0b42157a720d6b63a3289dfd6a4fc9b1
+size 629

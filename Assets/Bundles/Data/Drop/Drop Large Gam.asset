@@ -1,18 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 02c7bf0e6bb5db740ba1fd4cec7ef97f, type: 3}
-  m_Name: Drop Large Gam
-  m_EditorClassIdentifier: 
-  dropType: 3
-  prefab: {fileID: 1537621102715106445, guid: f4d4d0d16e89884448fd6e144d12d08c, type: 3}
-  affectedByMagnet: 1
-  dropCooldown: 0
+version https://git-lfs.github.com/spec/v1
+oid sha256:97e04bd1663193bbae17b0e4df2e2079e1d86bd96b7ba9825b481f3018981bbc
+size 546

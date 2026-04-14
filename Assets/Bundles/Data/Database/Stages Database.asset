@@ -1,18 +1,3 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 925c0123597e16c489f7e2219144907d, type: 3}
-  m_Name: Stages Database
-  m_EditorClassIdentifier: 
-  stages:
-  - {fileID: 11400000, guid: 4267b08ab4c956b4ca002fac61f07f26, type: 2}
-  - {fileID: 11400000, guid: 65cc8c2c02e900547ba566463492af67, type: 2}
-  - {fileID: 11400000, guid: 2cc23836d2ac4b748986d78dce1713aa, type: 2}
+version https://git-lfs.github.com/spec/v1
+oid sha256:0490824dc09b88db273a21442b9ac97b3a60eee686bd1c65563a0147d1ab4a1f
+size 630
