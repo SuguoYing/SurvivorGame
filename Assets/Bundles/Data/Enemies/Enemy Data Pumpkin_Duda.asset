@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fdb38c0a5465004d84b76e603f3ee46, type: 3}
+  m_Name: Enemy Data Pumpkin_Duda
+  m_EditorClassIdentifier: 
+  enemyType: 12
+  prefab: {fileID: 3663363525636372734, guid: 899c05b091d5f364bac6c69a76958d73, type: 3}
+  icon: {fileID: 21300000, guid: 12641bf0c234e5448a549975d8f35c15, type: 3}
+  enemyDropList:
+  - dropType: 0
+    chance: 90
+  - dropType: 1
+    chance: 80
+  - dropType: 2
+    chance: 50

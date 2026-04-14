@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9243079d1d16af49907120c059b995c, type: 3}
+  m_Name: Drop Database
+  m_EditorClassIdentifier: 
+  gems:
+  - {fileID: 11400000, guid: 7e7de2476f2109d41a2f295fd62d45eb, type: 2}
+  - {fileID: 11400000, guid: 6c3bc144a32ccff4ea3568152f284e54, type: 2}
+  - {fileID: 11400000, guid: 757f01d55c11cad4e912b7c8b7028c26, type: 2}
+  - {fileID: 11400000, guid: 9725d0dc21fc7e847ba58eb47f54d288, type: 2}
+  - {fileID: 11400000, guid: dca8f13efbb61a1488c46d6fd8a327ab, type: 2}
+  - {fileID: 11400000, guid: 42baeb13c2ca7f74088bbc688c0e791e, type: 2}
+  - {fileID: 11400000, guid: 32b162f0fbf9cbf438225eba80e14151, type: 2}
+  - {fileID: 11400000, guid: 940df9f091c1ba84d9b0ba16ffe34d6b, type: 2}
+  - {fileID: 11400000, guid: 429b5d8a78531c64fa6ef6b4c0da55b7, type: 2}

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fb969dd50a438d45b9176e14626575f, type: 3}
+  m_Name: Enemies Database
+  m_EditorClassIdentifier: 
+  enemies:
+  - {fileID: 11400000, guid: 2a53df923c71e324f9122a56326f15fb, type: 2}
+  - {fileID: 11400000, guid: 41d73e6fa46d8e94db43f28ce60f198e, type: 2}
+  - {fileID: 11400000, guid: f563ae436c8d6cd40bd028b02c95df40, type: 2}
+  - {fileID: 11400000, guid: 1c1b430be908afb40995a4998609bb2d, type: 2}
+  - {fileID: 11400000, guid: b0b872f0f6096914c9ba92a49b3cf21d, type: 2}
+  - {fileID: 11400000, guid: e8ff4c8f276e8c9499d0ef269963254d, type: 2}
+  - {fileID: 11400000, guid: 18f4446e41e103748a525d737dfd33bf, type: 2}
+  - {fileID: 11400000, guid: 465402714e68f644a91ad23fa9ab98f9, type: 2}
+  - {fileID: 11400000, guid: 1ce8eea941622b84ea7bc43069b81d06, type: 2}
+  - {fileID: 11400000, guid: 4c98c668475ac48408a413528436dcf9, type: 2}
+  - {fileID: 11400000, guid: 97d5ced3f89700b498bd4a29db140f6b, type: 2}
+  - {fileID: 11400000, guid: 6eedf998b3192424f8aab34177bfc50c, type: 2}
+  - {fileID: 11400000, guid: f4d6289dd5d6b424896d75f11a5341de, type: 2}
+  - {fileID: 11400000, guid: 1e0af49b6d7bc534d9277bf30f29f750, type: 2}
+  - {fileID: 11400000, guid: 97e901c164774034da1a69d17a9a16b7, type: 2}
+  - {fileID: 11400000, guid: 80d4b92fceea9ac43b21bc5001bc63dc, type: 2}
+  - {fileID: 11400000, guid: 9f3655f3e6a285e4a8cbba53325ec702, type: 2}

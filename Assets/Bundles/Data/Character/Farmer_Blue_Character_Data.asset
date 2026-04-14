@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e82dc72e3081ee14b8ade372515dd883, type: 3}
+  m_Name: Farmer_Blue_Character_Data
+  m_EditorClassIdentifier: 
+  characterName: Farmer_Blue
+  cost: 0
+  icon: {fileID: 978012912, guid: 99a24620d31e5ce4e823c32d11e17c2c, type: 3}
+  prefab: {fileID: 5047510180387489343, guid: fd566b6f23edf044c9617b4371976346, type: 3}
+  hasStartingAbility: 0
+  startingAbility: 0
+  baseHP: 100
+  baseDamage: 1
